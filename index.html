@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech X Gaming | Official Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #ff4757;
+            --secondary-color: #2f3542;
+            --accent-color: #70a1ff;
+            --bg-dark: #0a0a0a;
+            --text-light: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+        body { background-color: var(--bg-dark); color: var(--text-light); line-height: 1.6; }
+
+        /* Header & Nav */
+        header {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary-color); text-transform: uppercase; }
+
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: var(--primary-color); }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .hero h1 { font-size: 4rem; margin-bottom: 10px; text-shadow: 2px 2px 10px rgba(255, 71, 87, 0.5); }
+        .hero p { font-size: 1.2rem; max-width: 600px; margin-bottom: 20px; }
+
+        .btn {
+            background: var(--primary-color);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn:hover { background: #ff6b81; transform: scale(1.05); }
+
+        /* Videos Section */
+        .section { padding: 80px 5%; }
+        .section-title { text-align: center; margin-bottom: 50px; font-size: 2.5rem; color: var(--accent-color); }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .video-card {
+            background: #1a1a1a;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: 0.3s;
+            border: 1px solid #333;
+        }
+        .video-card:hover { transform: translateY(-10px); border-color: var(--primary-color); }
+
+        .video-card img { width: 100%; height: auto; }
+        .video-card-content { padding: 15px; }
+        .video-card-content h3 { font-size: 1.1rem; margin-bottom: 10px; }
+
+        /* Social Section */
+        .socials { background: var(--secondary-color); text-align: center; padding: 40px; }
+        .social-icons a {
+            color: white;
+            font-size: 2rem;
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+        .social-icons a:hover { color: var(--primary-color); }
+
+        footer { text-align: center; padding: 20px; font-size: 0.9rem; color: #888; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Tech X Gaming</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#videos">Videos</a>
+            <a href="#about">About</a>
+            <a href="https://www.youtube.com/@TechXGamingOfficial?sub_confirmation=1" target="_blank" style="color: var(--primary-color);">Subscribe</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to the Action</h1>
+        <p>I'm Milap! Join me for high-score challenges, epic walkthroughs, and the best gaming action on the web.</p>
+        <a href="https://www.youtube.com/@TechXGamingOfficial" class="btn" target="_blank">Watch Now on YouTube</a>
+    </section>
+
+    <section class="section" id="videos">
+        <h2 class="section-title">Latest Videos</h2>
+        <div class="video-grid">
+            <div class="video-card">
+                <div class="video-card-content">
+                    <h3>AI is Noob in front of me!</h3>
+                    <p>Playing VS AI Category in eFootball - pure fun!</p>
+                    <a href="https://www.youtube.com/watch?v=fFwK3vuH4qs" target="_blank" style="color:var(--accent-color); text-decoration:none;">Watch Video →</a>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-card-content">
+                    <h3>Blox Fruits in Roblox</h3>
+                    <p>Exploring the world of Roblox with epic gameplay.</p>
+                    <a href="#" style="color:var(--accent-color); text-decoration:none;">Watch Video →</a>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-card-content">
+                    <h3>Indian GTA 5</h3>
+                    <p>Super fun playing Indian Theft Aura! Don't miss it.</p>
+                    <a href="#" style="color:var(--accent-color); text-decoration:none;">Watch Video →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="socials" id="about">
+        <h2>Connect With Me</h2>
+        <p style="margin-bottom: 20px;">Follow the journey on all platforms</p>
+        <div class="social-icons">
+            <a href="https://www.youtube.com/@TechXGamingOfficial" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://instagram.com/techxgamingofficial" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Tech X Gaming Official. All Rights Reserved.</p>
+        <p>Created for @TechXGamingOfficial</p>
+    </footer>
+
+</body>
+</html>
